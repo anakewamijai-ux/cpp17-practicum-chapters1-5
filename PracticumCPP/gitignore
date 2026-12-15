@@ -1,0 +1,11 @@
+# CMake & Build directories
+cmake-build-*/
+build/
+*.exe
+*.o
+*.obj
+
+# IDE files
+.idea/
+.vscode/
+*.iml
